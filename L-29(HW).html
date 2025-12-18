@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asynchorous functions in JS</title>
+
+    <style>
+        body{
+            font-family: "Arial";
+        }
+    </style>
+</head>
+<body>
+    <center>
+        <h2>Async functions</h2>
+        <p id="asyncResult"></p>
+    </center>
+    <script>
+        async function multiplyNumbers(a,b) {
+            return a * b;
+        }
+        async function ayncResult() {
+            const res = await multiplyNumbers(20,69);
+            document.getElementById("asyncResult").innerHTML = "<b>Multiplication of numbers using async/await: </b>" + "20 x 69" + " = " + res;
+        }
+
+        ayncResult();
+    </script>
+</body>
+</html>
